@@ -1,0 +1,87 @@
+<html>
+    <head>
+        <title>CSS Practice 3</title>
+
+    <style>
+        h1,h2{
+            background-color: blanchedalmond;
+            display: inline;
+        }
+        /* CSS Background Color Example */
+        div{
+            background-color: lightblue;
+            padding: 10px;
+            text-align: center;
+            opacity: 0.5;
+        }
+        img{
+            width: 200px;
+            height: 200px;
+        }
+        .background-position-demo{
+            width: 300px;
+            height: 200px;
+            background-image: url("duck.jpeg");
+            background-repeat: no-repeat;
+            background-position: top left;
+            background-size: 120px 120px;
+            border: 1px solid black;
+        }
+        .background-attachment-demo{
+            width: 200px;
+            height: 200px;
+            margin-bottom: 16px;
+            background-image: url("duck.jpeg");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+        .background-scroll-demo{
+            background-attachment: scroll;
+        }
+        .background-fixed-demo{
+            background-attachment: fixed;
+        }
+    </style>
+    </head>
+<body>
+
+    <h1>CSS Backgrounds</h1>
+    <p>CSS backgrounds are used to add visual interest to web pages by applying background colors, images, gradients, and other effects to HTML elements. 
+        The background properties in CSS allow you to control the appearance of the background for an element.</p>
+
+    <h2>CSS Background Color</h2>
+    <p>The background-color property is used to set the background color of an HTML element. You can specify the color using color names, hexadecimal values, RGB values, or HSL values.</p>
+    <p>opacity is a CSS property that controls the transparency of an element. A value of 1 means fully opaque, while a value of 0 means fully transparent.</p>
+    <!-- Example of CSS Background Color -->
+    <div>
+        <p><strong>Hello, World!</strong></p>
+    </div>
+    <br><br>
+    
+    <h2>CSS Background Image</h2>
+    <p>The background-image property is used to set a background image for an HTML element. You can specify the image using a URL or a data URI.</p>
+    <img src="duck.jpeg" alt="Duck Image">>
+    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80" alt="Duck Image">
+    <br><br>
+
+    <h2>CSS Background Repeat</h2>
+    <p>The background-repeat property is used to control how a background image is repeated. You can specify whether the image should be repeated horizontally, vertically, or both.</p>
+    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80" alt="Duck Image" style="background-repeat: no-repeat;">
+    <img src="duck.jpeg" alt="Duck Image" style="background-repeat: repeat-x;">
+    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80" alt="Duck Image" style="background-repeat: repeat-y;">
+    <br><br>
+
+    <h2>CSS Background Position</h2>
+    <p>The background-position property is used to control the position of a background image within an HTML element. You can specify the position using keywords (e.g., top, bottom, left, right, center) or by using length values (e.g., pixels, percentages).</p>
+    <section class="background-position-demo"></section>
+    <br><br>
+
+    <h2>CSS Background Attachment</h2>
+    <p>The background-attachment property is used to control how a background image behaves when the content of an HTML element is scrolled. You can specify whether the background image should scroll with the content or remain fixed in place.</p>  
+    <h3>Scroll with the page</h3>
+    <section class="background-attachment-demo background-scroll-demo"></section>
+    <h3>Fixed in the viewport</h3>
+    <section class="background-attachment-demo background-fixed-demo"></section>
+</body>
+</html>
