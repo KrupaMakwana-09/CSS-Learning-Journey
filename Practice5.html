@@ -1,0 +1,158 @@
+<html>
+<head>
+    <title>CSS Practice5 </title>
+<style>
+
+body{
+    background-color: azure;
+}
+h1{
+    text-align: center;
+    color:chocolate;
+}
+div.top{
+    border: solid;
+    margin-top: 20px;
+    background-color: rgb(248, 209, 159);
+}
+p{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+div.right{
+    border: solid Red;
+    margin-right: 10%;
+    background-color:rgb(248, 209, 159);
+}
+div.left{
+    border:solid blue;
+    margin-left: 30px;
+    background-color:rgb(248, 209, 159);
+}
+div.bottom{
+    border: solid green;
+    margin-bottom: inherit;
+    background-color: rgb(248, 209, 159);
+}
+div.auto{
+    width: 300px;
+    margin: auto;
+    border: 1px solid red;
+}
+div.pad1{
+    border: solid red;
+    background-color: bisque;
+    padding-top: 30px;
+}
+div.pad2{
+    border: solid blue;
+    background-color: bisque;
+    padding-right: 20%;
+}
+div.pad3{
+    border: solid green;
+    background-color: bisque;
+    padding-left: 50px;
+}
+div.pad4{
+    border: solid brown;
+    background-color: bisque;
+    padding-bottom: 30px;
+}
+div.pad5{
+    width: 300px;
+    padding: 5%;
+    box-sizing: border-box;
+    background-color: lightblue;
+}
+
+</style>
+</head>
+<body>
+    <h1>CSS Margins</h1>
+
+    <p><strong>The CSS margin properties are used to create space around elements, outside of any defined borders.</strong></p>
+    <p><strong>Margins define the distance between an element's border and the surrounding elements.</strong></p>
+
+    <h4>CSS has properties for specifying the margin for each side of an element</h4>
+    <ul>
+        <li><b>margin-top</b> - sets the top margin of an element</li>
+        <li><b>margin-right</b> - sets the right margin of an element</li>
+        <li><b>margin-bottom</b> - sets the bottom margin of an element</li>
+        <li><b>margin-left</b> - sets the left margin of an element</li>
+
+        <p>All the margin properties can have the following values:</p>
+        <li><b>auto</b> - the browser calculates the margin</li>
+        <li><b>length</b> - specifies a margin in px, pt, cm, etc.</li>
+        <li><b>%</b> - specifies a margin in % of the width of the containing element</li>
+        <li><b>inherit</b> - specifies that the margin should be inherited from the parent element</li>
+    </ul>
+
+    <div class="top">
+        In CSS, margin-top sets the empty space outside the top edge of an element, pushing it down away from whatever is above it.
+    </div>
+    <br>
+
+    <div class="right">
+        In CSS, margin-right controls the outer space on the right side of an element—using positive values (like px, em, %, or auto) to push neighboring elements further away, 0 for no gap, or negative values to pull them closer together.
+    </div>
+    <br>
+
+    <div class="left">
+        In CSS, the margin-left property sets the empty space outside the left edge of an element, pushing it away from the container wall or neighboring content. You can give it fixed lengths like px or em, a percentage of the parent container's width, auto so the browser calculates it, or even a negative value to pull an element closer.
+    </div>
+    <br>
+
+    <div class="bottom">
+        In CSS, margin-bottom adds transparent breathing room below an element, pushing whatever comes next further down the page. 
+    </div>
+    <br>
+
+    
+     <div class="auto">
+        This div will be horizontally centered because it has margin: auto;
+    </div>
+    <br>
+
+    <h1>CSS Padding</h1>
+
+    <p><b>The CSS padding properties are used to generate space around an element's content, inside of any defined borders.</b></p>
+
+    <p><b>CSS has properties for specifying the padding for each side of an element:</b></p>
+    <ul>
+        <li><b>padding-top</b> - sets the top padding of an element</li>
+        <li><b>padding-right</b> - sets the right padding of an element</li>
+        <li><b>padding-bottom</b> - sets the bottom padding of an element</li>
+        <li><b>padding-left</b> - sets the left padding of an element</li>
+
+        <p><b>All the padding properties can have the following values:</b></p>
+        <li><b>length</b> - specifies a padding in px, pt, cm, etc.</li>
+        <li><b>%</b> - specifies a padding in % of the width of the containing element</li>
+        <li><b>inherit</b> - specifies that the padding should be inherited from the parent element</li>
+    </ul>
+    
+    <div class="pad1">
+         The CSS padding-top property adds breathing room between the top edge of an element's content and its border, pushing the content down without moving neighboring elements.
+    </div>
+    <br>
+
+    <div class="pad2">
+        The CSS padding-right property adds breathing room between an element's content and its right border, preventing text or other elements from sitting flush against the right edge.
+    </div>
+    <br>
+
+    <div class="pad3">
+        The CSS padding-left property adds breathing room between an element's left border and its content (like text or images), keeping the background of the element intact inside that space.
+    </div>
+    <br>
+
+    <div class="pad4">
+        The CSS padding-bottom property adds breathing room between an element's content and its bottom border, keeping text or backgrounds from feeling cramped.
+    </div>
+    <br>
+
+    <div class="pad5">
+        The width of this div remains at 300px, in spite of the 50px of total left and right padding, because of the box-sizing: border-box property.
+    </div>
+    
+</body>
+</html>
