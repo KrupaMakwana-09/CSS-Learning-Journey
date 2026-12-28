@@ -1,0 +1,130 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color:aliceblue
+}
+h1,h2{
+    color: #b81616;
+    text-align: left;   
+}
+p{
+    color: black;
+    line-height: 1.6;
+    text-align: left;
+}
+p.highlight{
+    background-color: yellow;
+    font-weight: bold;
+}
+p.dotted{
+    border: 3px dotted brown;
+    padding: 10px;
+}
+p.dashed{
+    border: 3px dashed brown;
+    padding: 10px;
+}
+p.solid{
+    border: 3px solid brown;
+    padding: 10px;
+}
+p.double{
+    border: 4px double brown;
+    padding: 10px;
+}
+p.groove{
+    border: 4px groove brown;
+    padding: 10px;
+}
+p.ridge{
+    border: 4px ridge brown;
+    padding: 10px;
+}
+p.inset{
+    border: 4px inset brown;
+    padding: 10px;
+}
+p.outset{
+    border: 4px outset brown;
+    padding: 10px;
+}
+p.none{
+    border: none;
+    padding: 10px;
+}
+p.hidden{
+    border: 3px hidden brown;
+    padding: 10px;
+}
+p.mix{
+    border: 3px solid brown;
+    padding: 10px;
+}
+p.one{
+    border-style: solid;
+    border-width: thin;
+}
+p.two{
+    border-style: solid;
+    border-width: 5px 10px 10px 5px;
+}
+p.three{
+    border-style: dotted;
+    border-width: 4px;
+}
+p.four{
+    border-style: inset;
+    border-width: medium;
+}
+p.five{
+    border-style: solid;
+    border-width: thick;
+}
+p.six{
+    border-style: outset;
+    border-width: 10px;
+}
+p.first{
+    border-style: solid;
+    border-color: Red;
+}
+p.second{
+    border-style: dotted;
+    border-color: pink;
+}
+p.third{
+    border-style: double;
+    border-color: yellow;
+    border-width: 7px;
+}
+p.fouth{
+    border-style: solid;
+    border-color: red rgb(90, 164, 229) blue green;
+}
+p.sides{
+    border-top-style: dotted;
+    border-right-style: solid;
+    border-left-style: solid;
+    border-bottom-style: dotted;
+    /*you can also write border-style: dotted solid;*/
+}
+div{
+    border: 5px solid red;
+}
+p.left{
+    border-left: 10px solid green;
+    
+}
+p.buttom{
+    border-bottom: 6px solid blue;
+}
+p.radius{
+    border: 2px solid red;
+    border-radius: 5px;
+}
+q{
+    border-style: solid;
+    border: 3px solid blue;
+    border-radius: 7px;
+    border-width: medium;
+}
