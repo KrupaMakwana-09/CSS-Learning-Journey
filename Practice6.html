@@ -1,0 +1,236 @@
+<html>
+<head>
+    <title>CSS Practice-6</title>
+
+    <style>
+        body {
+            background-color: cornsilk;
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: blueviolet;
+        }
+
+        /* Height and Width */
+
+        .main {
+            display: flex;
+            align-items: flex-start;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .container {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .ex1 {
+            height: 70px;
+            width: 200px;
+            padding: 2%;
+            background-color: lightblue;
+        }
+
+        .ex2 {
+            height: 200px;
+            width: 100px;
+            padding: 1%;
+            margin: 1%;
+            background-color: lightpink;
+        }
+
+        .ex3 {
+            color: blueviolet;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        /* Min and Max Height and Width */
+
+        .main1 {
+            display: flex;
+            align-items: flex-start;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .container1 {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .ex4 {
+            height: 200px;
+            width: 250px;
+            max-height: 300px;
+            max-width: 500px;
+            padding: 2%;
+            background-color: lightblue;
+        }
+
+        .ex5 {
+            height: 200px;
+            width: 150px;
+            min-height: 150px;
+            min-width: 120px;
+            padding: 1%;
+            margin: 1%;
+            background-color: lightpink;
+        }
+
+        .ex6 {
+            color: blueviolet;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        /* Box Model */
+
+        .box {
+            width: 300px;
+            padding: 20px;
+            border: 5px solid blueviolet;
+            margin: 20px;
+            background-color: lightyellow;
+        }
+
+        ul {
+            line-height: 1.8;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Height and Width</h1>
+
+    <p>
+        <b>The CSS height and width properties are used
+        to set the height and width of an element.</b>
+    </p>
+
+    <div class="main">
+
+        <div class="container">
+
+            <div class="ex1">
+                HELLO, EVERYONE! <br>
+                Height = 70px <br>
+                Width = 200px <br>
+                Padding = 2%
+            </div>
+
+            <div class="ex2">
+                HELLO, EVERYONE! <br>
+                Height = 200px <br>
+                Width = 100px <br>
+                Padding = 1% <br>
+                Margin = 1%
+            </div>
+
+        </div>
+
+        <div class="values">
+
+            <p class="ex3">CSS Height and Width Values</p>
+
+            <ul>
+                <li><b>auto</b> - This is default.
+                The browser calculates the height and width.</li>
+
+                <li><b>length</b> - Defines the height or
+                width in px, cm, em, etc.</li>
+
+                <li><b>%</b> - Defines the height or width
+                in percent of the containing block.</li>
+
+                <li><b>initial</b> - Sets the height or width
+                to its initial value.</li>
+
+                <li><b>inherit</b> - Inherits the height or
+                width from its parent.</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <h1>CSS Min/Max Height and Width</h1>
+
+    <p>
+        <b>The min-width and max-width properties are used
+        to set the minimum and maximum width of an element.</b>
+    </p>
+
+    <p>
+        <b>The min-height and max-height properties are used
+        to set the minimum and maximum height of an element.</b>
+    </p>
+
+    <div class="main1">
+
+        <div class="container1">
+
+            <div class="ex4">
+                HELLO, EVERYONE! <br>
+                Height = 200px <br>
+                Width = 250px <br>
+                Max-height = 300px <br>
+                Max-width = 500px
+            </div>
+
+            <div class="ex5">
+                HELLO, EVERYONE! <br>
+                Min-height = 150px <br>
+                Min-width = 120px
+            </div>
+
+        </div>
+
+        <div class="values1">
+
+            <p class="ex6">CSS Min/Max Width Values</p>
+
+            <ul>
+                <li><b>length</b> - Defines the width
+                in px, cm, em, etc.</li>
+
+                <li><b>%</b> - Defines the width
+                in percent of the containing block.</li>
+
+                <li><b>none</b> - There is no maximum width.</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <h1>CSS Box Model</h1>
+
+    <p>
+        <b>In CSS, the term "box model" is used when talking
+        about web design and layout.</b>
+    </p>
+
+    <p>
+        <b>Every box consists of four parts:</b>
+        <mark>Content, Padding, Border and Margin.</mark>
+    </p>
+
+    <div class="box">
+        This is a CSS Box Model example.
+    </div>
+
+</body>
+</html>
