@@ -1,0 +1,514 @@
+/* Basic Styling */
+
+body {
+    background-color: linen;
+    margin: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: black;
+}
+
+h2 {
+    color: darkred;
+}
+
+h3 {
+    color: darkmagenta;
+}
+
+p {
+    line-height: 1.6;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+hr {
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+
+/* CSS Font Family */
+
+.arial {
+    font-family: Arial, Helvetica, sans-serif;
+    color: darkmagenta;
+}
+
+.times {
+    font-family: "Times New Roman", Times, serif;
+    color: darkolivegreen;
+}
+
+.verdana {
+    font-family: Verdana, Geneva, sans-serif;
+    color: darkmagenta;
+}
+
+.georgia {
+    font-family: Georgia, "Times New Roman", serif;
+    color: darkolivegreen;
+}
+
+.courier {
+    font-family: "Courier New", Courier, monospace;
+    color: darkmagenta;
+}
+
+
+/* CSS Generic Font Families */
+
+.serif {
+    font-family: serif;
+    color: darkmagenta;
+}
+
+.sans {
+    font-family: sans-serif;
+    color: darkolivegreen;
+}
+
+.mono {
+    font-family: monospace;
+    color: darkmagenta;
+}
+
+.cursive {
+    font-family: cursive;
+    color: darkolivegreen;
+}
+
+.fantasy {
+    font-family: fantasy;
+    color: darkmagenta;
+}
+
+
+/* CSS Web Safe Fonts */
+
+.fallback {
+    font-family: Tahoma, Verdana, sans-serif;
+    color: darkolivegreen;
+}
+
+.tahoma {
+    font-family: Tahoma, sans-serif;
+    color: darkmagenta;
+}
+
+.trebuchet {
+    font-family: "Trebuchet MS", sans-serif;
+    color: darkolivegreen;
+}
+
+.garamond {
+    font-family: Garamond, serif;
+    color: darkmagenta;
+}
+
+.brush {
+    font-family: "Brush Script MT", cursive;
+    color: darkolivegreen;
+}
+
+.arial, .times, .verdana, .georgia,
+.courier, .serif, .sans, .mono,
+.cursive, .fantasy, .fallback, .tahoma,
+.trebuchet, .garamond, .brush {
+    font-size: 20px;
+    text-align: center;
+}
+
+
+/* CSS Font Fallbacks */
+
+.fallback1 {
+    font-family: "Times New Roman", Times, serif;
+}
+
+.fallback2 {
+    font-family: Georgia, serif;
+}
+
+.fallback3 {
+    font-family: Garamond, serif;
+}
+
+.fallback4 {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.fallback5 {
+    font-family: Tahoma, Verdana, sans-serif;
+}
+
+.fallback6 {
+    font-family: "Trebuchet MS", Helvetica, sans-serif;
+}
+
+.fallback7 {
+    font-family: Geneva, Verdana, sans-serif;
+}
+
+.fallback8 {
+    font-family: "Courier New", Courier, monospace;
+}
+
+.fallback9 {
+    font-family: "Brush Script MT", cursive;
+}
+
+.fallback10 {
+    font-family: Copperplate, Papyrus, fantasy;
+}
+
+.fallback1, .fallback2, .fallback3,
+.fallback4, .fallback5, .fallback6,
+.fallback7, .fallback8, .fallback9,
+.fallback10 {
+    font-size: 20px;
+    color: darkolivegreen;
+    text-align: center;
+}
+
+
+/* CSS Font Style */
+
+.normal {
+    font-style: normal;
+}
+
+.italic {
+    font-style: italic;
+}
+
+.oblique {
+    font-style: oblique;
+}
+
+
+/* CSS Font Weight */
+
+.weight-normal {
+    font-weight: normal;
+}
+
+.weight-light {
+    font-weight: lighter;
+}
+
+.weight-bold {
+    font-weight: bold;
+}
+
+.weight-bolder {
+    font-weight: bolder;
+}
+
+.weight-900 {
+    font-weight: 900;
+}
+
+
+/* CSS Font Variant */
+
+.variant-normal {
+    font-variant: normal;
+}
+
+.small-caps {
+    font-variant: small-caps;
+}
+
+
+/* CSS Font Size with Pixels */
+
+.size-px1 {
+    font-size: 16px;
+}
+
+.size-px2 {
+    font-size: 25px;
+}
+
+.size-px3 {
+    font-size: 40px;
+}
+
+
+/* CSS Font Size with Em */
+
+.size-em1 {
+    font-size: 1em;
+}
+
+.size-em2 {
+    font-size: 1.5em;
+}
+
+.size-em3 {
+    font-size: 2em;
+}
+
+
+/* CSS Font Size with Rem */
+
+.size-rem1 {
+    font-size: 1rem;
+}
+
+.size-rem2 {
+    font-size: 1.5rem;
+}
+
+.size-rem3 {
+    font-size: 2rem;
+}
+
+
+/* CSS Font Size with Percentage */
+
+.size-percent1 {
+    font-size: 100%;
+}
+
+.size-percent2 {
+    font-size: 150%;
+}
+
+.size-percent3 {
+    font-size: 200%;
+}
+
+
+/* CSS Font Size with VW */
+
+.size-vw {
+    font-size: 4vw;
+}
+
+
+/* CSS Font Size with Keywords */
+
+.size-small {
+    font-size: small;
+}
+
+.size-medium {
+    font-size: medium;
+}
+
+.size-large {
+    font-size: large;
+}
+
+.size-xlarge {
+    font-size: x-large;
+}
+
+
+/* Common Styling */
+
+.normal, .italic, .oblique,
+.weight-normal, .weight-light, .weight-bold,
+.weight-bolder, .weight-900,
+.variant-normal, .small-caps,
+.size-px1, .size-px2, .size-px3,
+.size-em1, .size-em2, .size-em3,
+.size-rem1, .size-rem2, .size-rem3,
+.size-percent1, .size-percent2, .size-percent3,
+.size-vw, .size-small, .size-medium,
+.size-large, .size-xlarge {
+    text-align: center;
+    color: darkmagenta;
+}
+
+
+/* CSS Google Fonts */
+
+.google-sofia {
+    font-family: "Sofia", cursive;
+    font-size: 30px;
+    color: darkmagenta;
+    text-align: center;
+}
+
+.google-trirong {
+    font-family: "Trirong", serif;
+    font-size: 30px;
+    color: darkolivegreen;
+    text-align: center;
+}
+
+.google-audiowide {
+    font-family: "Audiowide", sans-serif;
+    font-size: 30px;
+    color: darkmagenta;
+    text-align: center;
+}
+
+
+/* CSS Great Font Pairings */
+
+
+/* 1. Georgia and Verdana */
+
+.pair1-heading {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.pair1-text {
+    font-family: Verdana, sans-serif;
+    font-size: 20px;
+}
+
+
+/* 2. Helvetica and Garamond */
+
+.pair2-heading {
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.pair2-text {
+    font-family: Garamond, serif;
+    font-size: 20px;
+}
+
+
+/* 3. Merriweather and Open Sans */
+
+.pair3-heading {
+    font-family: "Merriweather", serif;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.pair3-text {
+    font-family: "Open Sans", sans-serif;
+    font-size: 20px;
+}
+
+
+/* 4. Ubuntu and Lora */
+
+.pair4-heading {
+    font-family: "Ubuntu", sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.pair4-text {
+    font-family: "Lora", serif;
+    font-size: 20px;
+}
+
+
+/* 5. Abril Fatface and Poppins */
+
+.pair5-heading {
+    font-family: "Abril Fatface", cursive;
+    font-size: 30px;
+}
+
+.pair5-text {
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+}
+
+
+/* 6. Cinzel and Fauna One */
+
+.pair6-heading {
+    font-family: "Cinzel", serif;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.pair6-text {
+    font-family: "Fauna One", serif;
+    font-size: 20px;
+}
+
+
+/* 7. Fjalla One and Libre Baskerville */
+
+.pair7-heading {
+    font-family: "Fjalla One", sans-serif;
+    font-size: 30px;
+}
+
+.pair7-text {
+    font-family: "Libre Baskerville", serif;
+    font-size: 20px;
+}
+
+
+/* 8. Space Mono and Muli */
+
+.pair8-heading {
+    font-family: "Space Mono", monospace;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.pair8-text {
+    font-family: "Muli", sans-serif;
+    font-size: 20px;
+}
+
+
+/* 9. Spectral and Rubik */
+
+.pair9-heading {
+    font-family: "Spectral", serif;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.pair9-text {
+    font-family: "Rubik", sans-serif;
+    font-size: 20px;
+}
+
+
+/* 10. Oswald and Noto Sans */
+
+.pair10-heading {
+    font-family: "Oswald", sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.pair10-text {
+    font-family: "Noto Sans", sans-serif;
+    font-size: 20px;
+}
+
+
+/* Common Font Pairing Styling */
+
+.pair1-heading, .pair2-heading, .pair3-heading,
+.pair4-heading, .pair5-heading, .pair6-heading,
+.pair7-heading, .pair8-heading, .pair9-heading,
+.pair10-heading {
+    color: darkmagenta;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.pair1-text, .pair2-text, .pair3-text,
+.pair4-text, .pair5-text, .pair6-text,
+.pair7-text, .pair8-text, .pair9-text,
+.pair10-text {
+    color: darkolivegreen;
+    text-align: center;
+    margin-top: 5px;
+}

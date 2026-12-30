@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Practice 9 - Fonts</title>
+
+    <!-- Google Fonts -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia&family=Trirong&family=Audiowide&family=Merriweather&family=Open+Sans&family=Ubuntu&family=Lora&family=Abril+Fatface&family=Poppins&family=Cinzel&family=Fauna+One&family=Fjalla+One&family=Libre+Baskerville&family=Space+Mono&family=Muli&family=Spectral&family=Rubik&family=Oswald&family=Noto+Sans&display=swap">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1><i>CSS Fonts</i></h1>
+
+    <h2>Font Selection is Important</h2>
+    <p><b>CSS font properties are used to change the style, size, type, and thickness of text.</b></p>
+
+    <!-- CSS Font Family -->
+
+    <h2>The CSS font-family Property</h2>
+    <p><b>Font-family is a CSS property used to specify the type of font for an HTML element.</b></p>
+
+    <p><b>Some Common Font Families:</b></p>
+
+    <ul>
+        <li><b>1.</b> Arial</li>
+        <li><b>2.</b> Times New Roman</li>
+        <li><b>3.</b> Verdana</li>
+        <li><b>4.</b> Georgia</li>
+        <li><b>5.</b> Courier New</li>
+    </ul>
+
+    <p class="arial"><b>This is Arial font-family</b></p>
+    <p class="times"><b>This is Times New Roman font-family</b></p>
+    <p class="verdana"><b>This is Verdana font-family</b></p>
+    <p class="georgia"><b>This is Georgia font-family</b></p>
+    <p class="courier"><b>This is Courier New font-family</b></p>
+
+    <hr>
+
+    <!-- CSS Generic Font Families -->
+
+    <h2>CSS Generic Font Families</h2>
+    <p><b>In CSS, there are five commonly used generic font families:</b></p>
+
+    <ul>
+        <li><b>Serif fonts</b> - Traditional fonts.</li>
+        <li><b>Sans-serif fonts</b> - Modern fonts.</li>
+        <li><b>Monospace fonts</b> - Fixed-width fonts.</li>
+        <li><b>Cursive fonts</b> - Handwriting-style fonts.</li>
+        <li><b>Fantasy fonts</b> - Decorative fonts.</li>
+    </ul>
+
+    <p class="serif"><b>This is a Serif font</b></p>
+    <p class="sans"><b>This is a Sans-serif font</b></p>
+    <p class="mono"><b>This is a Monospace font</b></p>
+    <p class="cursive"><b>This is a Cursive font</b></p>
+    <p class="fantasy"><b>This is a Fantasy font</b></p>
+
+    <hr>
+
+    <!-- CSS Web Safe Fonts -->
+
+    <h2>CSS Web Safe Fonts</h2>
+
+    <h2>What are Web Safe Fonts?</h2>
+    <p><b>Web safe fonts are fonts that are commonly available across browsers and devices.</b></p>
+
+    <h2>Fallback Fonts</h2>
+    <p><b>Fallback fonts are backup fonts. If the first font is not available, the browser uses the next font.</b></p>
+
+    <p class="fallback"><b>This is a fallback font example.</b></p>
+
+    <h2>Web Safe Fonts for HTML and CSS</h2>
+
+    <h3>1. Arial (sans-serif)</h3>
+    <p class="arial">Lorem ipsum dolor sit amet.</p>
+
+    <h3>2. Verdana (sans-serif)</h3>
+    <p class="verdana">Lorem ipsum dolor sit amet.</p>
+
+    <h3>3. Tahoma (sans-serif)</h3>
+    <p class="tahoma">Lorem ipsum dolor sit amet.</p>
+
+    <h3>4. Trebuchet MS (sans-serif)</h3>
+    <p class="trebuchet">Lorem ipsum dolor sit amet.</p>
+
+    <h3>5. Times New Roman (serif)</h3>
+    <p class="times">Lorem ipsum dolor sit amet.</p>
+
+    <h3>6. Georgia (serif)</h3>
+    <p class="georgia">Lorem ipsum dolor sit amet.</p>
+
+    <h3>7. Garamond (serif)</h3>
+    <p class="garamond">Lorem ipsum dolor sit amet.</p>
+
+    <h3>8. Courier New (monospace)</h3>
+    <p class="courier">Lorem ipsum dolor sit amet.</p>
+
+    <h3>9. Brush Script MT (cursive)</h3>
+    <p class="brush">Lorem ipsum dolor sit amet.</p>
+
+    <hr>
+
+    <!-- CSS Font Fallbacks -->
+
+    <h2>CSS Font Fallbacks</h2>
+    <p><b>Fallback fonts are backup fonts. If the first font is not available, the browser uses the next font.</b></p>
+
+    <h2>Commonly Used Font Fallbacks</h2>
+
+    <ul>
+        <li><b>Serif</b></li>
+        <li><b>Sans-serif</b></li>
+        <li><b>Monospace</b></li>
+        <li><b>Cursive</b></li>
+        <li><b>Fantasy</b></li>
+    </ul>
+
+    <h2>Serif Fonts</h2>
+
+    <h3>1. Times New Roman, Times, serif</h3>
+    <p class="fallback1">This is a paragraph.</p>
+
+    <h3>2. Georgia, serif</h3>
+    <p class="fallback2">This is a paragraph.</p>
+
+    <h3>3. Garamond, serif</h3>
+    <p class="fallback3">This is a paragraph.</p>
+
+    <h2>Sans-serif Fonts</h2>
+
+    <h3>1. Arial, Helvetica, sans-serif</h3>
+    <p class="fallback4">This is a paragraph.</p>
+
+    <h3>2. Tahoma, Verdana, sans-serif</h3>
+    <p class="fallback5">This is a paragraph.</p>
+
+    <h3>3. Trebuchet MS, Helvetica, sans-serif</h3>
+    <p class="fallback6">This is a paragraph.</p>
+
+    <h3>4. Geneva, Verdana, sans-serif</h3>
+    <p class="fallback7">This is a paragraph.</p>
+
+    <h2>Monospace Fonts</h2>
+    <h3>Courier New, Courier, monospace</h3>
+    <p class="fallback8">This is a paragraph.</p>
+
+    <h2>Cursive Fonts</h2>
+    <h3>Brush Script MT, cursive</h3>
+    <p class="fallback9">This is a paragraph.</p>
+
+    <h2>Fantasy Fonts</h2>
+    <h3>Copperplate, Papyrus, fantasy</h3>
+    <p class="fallback10">This is a paragraph.</p>
+
+    <hr>
+
+    <!-- CSS Font Style -->
+
+    <h2>CSS Font Style</h2>
+    <p><b>Font-style is used to specify the style of text.</b></p>
+
+    <p class="normal">This is Normal font style.</p>
+    <p class="italic">This is Italic font style.</p>
+    <p class="oblique">This is Oblique font style.</p>
+
+    <hr>
+
+    <!-- CSS Font Weight -->
+
+    <h2>CSS Font Weight</h2>
+    <p><b>Font-weight is used to change the thickness of text.</b></p>
+
+    <p class="weight-normal">Normal Font Weight</p>
+    <p class="weight-light">Lighter Font Weight</p>
+    <p class="weight-bold">Bold Font Weight</p>
+    <p class="weight-bolder">Bolder Font Weight</p>
+    <p class="weight-900">Font Weight 900</p>
+
+    <hr>
+
+    <!-- CSS Font Variant -->
+
+    <h2>CSS Font Variant</h2>
+    <p><b>Font-variant is used to display text in small capital letters.</b></p>
+
+    <p class="variant-normal">This is Normal Font Variant.</p>
+    <p class="small-caps">This is Small Caps Font Variant.</p>
+
+    <hr>
+
+    <!-- CSS Font Size -->
+
+    <h2>CSS Font Size</h2>
+    <p><b>Font-size is used to change the size of text.</b></p>
+
+    <h3>1. Font Size with Pixels (px)</h3>
+
+    <p class="size-px1">Font Size 16px</p>
+    <p class="size-px2">Font Size 25px</p>
+    <p class="size-px3">Font Size 40px</p>
+
+    <h3>2. Font Size with Em</h3>
+
+    <p class="size-em1">Font Size 1em</p>
+    <p class="size-em2">Font Size 1.5em</p>
+    <p class="size-em3">Font Size 2em</p>
+
+    <h3>3. Font Size with Rem</h3>
+
+    <p class="size-rem1">Font Size 1rem</p>
+    <p class="size-rem2">Font Size 1.5rem</p>
+    <p class="size-rem3">Font Size 2rem</p>
+
+    <h3>4. Font Size with Percentage (%)</h3>
+
+    <p class="size-percent1">Font Size 100%</p>
+    <p class="size-percent2">Font Size 150%</p>
+    <p class="size-percent3">Font Size 200%</p>
+
+    <h3>5. Font Size with VW</h3>
+
+    <p class="size-vw">Font Size with VW</p>
+
+    <h3>6. Font Size with Keywords</h3>
+
+    <p class="size-small">Small Font Size</p>
+    <p class="size-medium">Medium Font Size</p>
+    <p class="size-large">Large Font Size</p>
+    <p class="size-xlarge">Extra Large Font Size</p>
+
+    <hr>
+
+    <!-- CSS Google Fonts -->
+
+    <h2>CSS Google Fonts</h2>
+
+    <p><b>Google Fonts provides free fonts that can be used in HTML and CSS.</b></p>
+
+    <h3>1. Sofia Font</h3>
+    <p class="google-sofia">Welcome to CSS Google Fonts</p>
+
+    <h3>2. Trirong Font</h3>
+    <p class="google-trirong">Learning CSS is interesting.</p>
+
+    <h3>3. Audiowide Font</h3>
+    <p class="google-audiowide">This is Audiowide Google Font.</p>
+
+    <hr>
+
+    <!-- CSS Great Font Pairings -->
+
+    <h2>CSS Great Font Pairings</h2>
+
+    <p><b>Font pairing means using two different fonts together to create a beautiful and readable design.</b></p>
+
+    <h3>1. Georgia and Verdana</h3>
+    <p class="pair1-heading">Georgia Heading</p>
+    <p class="pair1-text">Verdana is used for the paragraph text.</p>
+
+    <h3>2. Helvetica and Garamond</h3>
+    <p class="pair2-heading">Helvetica Heading</p>
+    <p class="pair2-text">Garamond is used for the paragraph text.</p>
+
+    <h3>3. Merriweather and Open Sans</h3>
+    <p class="pair3-heading">Merriweather Heading</p>
+    <p class="pair3-text">Open Sans is used for the paragraph text.</p>
+
+    <h3>4. Ubuntu and Lora</h3>
+    <p class="pair4-heading">Ubuntu Heading</p>
+    <p class="pair4-text">Lora is used for the paragraph text.</p>
+
+    <h3>5. Abril Fatface and Poppins</h3>
+    <p class="pair5-heading">Abril Fatface Heading</p>
+    <p class="pair5-text">Poppins is used for the paragraph text.</p>
+
+    <h3>6. Cinzel and Fauna One</h3>
+    <p class="pair6-heading">Cinzel Heading</p>
+    <p class="pair6-text">Fauna One is used for the paragraph text.</p>
+
+    <h3>7. Fjalla One and Libre Baskerville</h3>
+    <p class="pair7-heading">Fjalla One Heading</p>
+    <p class="pair7-text">Libre Baskerville is used for the paragraph text.</p>
+
+    <h3>8. Space Mono and Muli</h3>
+    <p class="pair8-heading">Space Mono Heading</p>
+    <p class="pair8-text">Muli is used for the paragraph text.</p>
+
+    <h3>9. Spectral and Rubik</h3>
+    <p class="pair9-heading">Spectral Heading</p>
+    <p class="pair9-text">Rubik is used for the paragraph text.</p>
+
+    <h3>10. Oswald and Noto Sans</h3>
+    <p class="pair10-heading">Oswald Heading</p>
+    <p class="pair10-text">Noto Sans is used for the paragraph text.</p>
+
+</body>
+</html>
