@@ -1,0 +1,250 @@
+body {
+    background-color: linen;
+}
+
+h1 {
+    text-align: center;
+    color: black;
+}
+
+h2 {
+    color: brown;
+    text-align: left;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+.left, .right, .center, .justify {
+    border: 3px solid brown;
+    width: fit-content;
+    padding: 10px;
+}
+
+.left {
+    text-align: left;
+    margin-right: auto;
+}
+
+.right {
+    text-align: right;
+    margin-left: auto;
+}
+
+.center {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.justify {
+    text-align: justify;
+}
+.auto, .left, .right, .center, .justify, .start, .end {
+    width: 300px;
+    border: 3px solid brown;
+    padding: 15px;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.auto {
+    text-align-last: auto;
+}
+
+.left {
+    text-align-last: left;
+}
+
+.right {
+    text-align-last: right;
+}
+
+.center {
+    text-align-last: center;
+}
+
+.justify {
+    text-align-last: justify;
+}
+
+.start {
+    text-align-last: start;
+}
+
+.end {
+    text-align-last: end;
+}
+span {
+    display: inline-block;
+    border: 3px solid brown;
+    background-color: lightyellow;
+    padding: 5px;
+    font-size: 18px;
+}
+
+.baseline {
+    vertical-align: baseline;
+}
+
+.length {
+    vertical-align: 20px;
+}
+
+.sub {
+    vertical-align: sub;
+}
+
+.super {
+    vertical-align: super;
+}
+
+.top {
+    vertical-align: top;
+}
+
+.text-top {
+    vertical-align: text-top;
+}
+
+.middle {
+    vertical-align: middle;
+}
+
+.bottom {
+    vertical-align: bottom;
+}
+
+.text-bottom {
+    vertical-align: text-bottom;
+}
+.uni{
+    direction: rtl;
+    unicode-bidi: bidi-override;
+    font-size: large;
+    border: 3px solid brown;    
+}
+.a {
+    text-decoration-line: underline;
+}
+.b {
+    text-decoration-line: overline;
+}
+.c {
+    text-decoration-line: line-through;
+}
+.d {
+    text-decoration-line: underline overline;
+}
+.e {
+    text-decoration-line: underline;
+    text-decoration-color: red;
+}
+.f {
+    text-decoration-line: underline;
+    text-decoration-color: blue;
+}
+.g {
+    text-decoration-line: underline;
+    text-decoration-color: green;
+}
+.h {
+    text-decoration-line: underline;
+    text-decoration-color: purple;
+}
+.i {
+    text-decoration-line: underline;
+    text-decoration-style: solid;
+}
+.j {
+    text-decoration-line: underline;
+    text-decoration-style: double;
+}
+.k {
+    text-decoration-line: underline;
+    text-decoration-style: dotted;
+}
+.l {
+    text-decoration-line: underline;
+    text-decoration-style: dashed;
+}
+.m {
+    text-decoration-line: underline;
+    text-decoration-style: wavy;
+    text-decoration-color: red;
+}
+
+.n {
+    text-decoration-line: underline;
+    text-decoration-thickness: 2px;
+}
+.o {
+    text-decoration-line: underline;
+    text-decoration-thickness: 5px;
+}
+.p {
+    text-decoration-line: underline;
+    text-decoration-thickness: 10px;
+}
+.q {
+    text-decoration-line: underline;
+    text-decoration-thickness: 25%;
+}
+.r {
+    text-transform: none;
+    border: 2px solid black;
+}
+.s {
+    text-transform: capitalize;
+    border: 2px solid black;
+}
+.t {
+    text-transform: uppercase;
+    border: 2px solid black;
+}
+.u {
+    text-transform: lowercase;
+    border: 2px solid black;
+}
+.a {
+    text-indent: 50px;
+    border: 2px solid black;
+}
+.b {
+    letter-spacing: 5px;
+    border: 2px solid black;
+}
+.c {
+    line-height: 2;
+    border: 2px solid black;
+}
+.d {
+    word-spacing: 15px;
+    border: 2px solid black;
+}
+.e {
+    white-space: pre;
+    border: 2px solid black;
+}
+.v {
+    text-shadow: 2px 2px;
+    font-size: 30px;
+}
+.w {
+    text-shadow: 3px 3px red;
+    font-size: 30px;
+}
+.x {
+    text-shadow: 3px 3px 5px;
+    font-size: 30px;
+}
+.y {
+    text-shadow: 3px 3px 5px blue;
+    font-size: 30px;
+}
+.z {
+    text-shadow: 2px 2px red, 4px 4px blue;
+    font-size: 30px;
+}
+/*text-shadow: h-shadow v-shadow blur-radius color;*/
