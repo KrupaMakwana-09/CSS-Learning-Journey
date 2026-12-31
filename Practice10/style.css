@@ -1,0 +1,259 @@
+body {
+    background-color: #f4f4f4;
+    font-family: Arial;
+    margin: 30px;
+    padding: 20px;
+}
+h1 {
+    color: darkblue;
+    text-align: center;
+    background-color: lightblue;
+    padding: 15px;
+    border-radius: 10px;
+}
+h2 {
+    color: darkgreen;
+    border-bottom: 2px solid darkgreen;
+    padding-bottom: 5px;
+}
+h3 {
+    color: darkred;
+}
+p {
+    color: #333333;
+    font-size: 18px;
+    line-height: 1.6;
+}
+ul {
+    font-size: 18px;
+    color: darkblue;
+}
+.fas {
+    font-size: 40px;
+    color: purple;
+    background-color: white;
+    padding: 15px;
+    margin: 10px;
+    border: 2px solid purple;
+    border-radius: 10px;
+    text-shadow: 2px 2px 5px gray;
+    display: inline-block;
+}
+.fa-heart {
+    color: red;
+}
+.fa-cloud {
+    color: blue;
+}
+.fa-car {
+    color: green;
+}
+.fa-star {
+    color: orange;
+}
+.fa-user {
+    color: purple;
+}
+.fa-bell {
+    color: gold;
+}
+.fa-home {
+    color: brown;
+}
+.fa-bars {
+    color: black;
+}
+.material-icons {
+    font-family: 'Material Icons';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 40px;
+    color: blue;
+    background-color: white;
+    padding: 15px;
+    margin: 10px;
+    border: 2px solid blue;
+    border-radius: 10px;
+    display: inline-block;
+    line-height: 1;
+    white-space: nowrap;
+    direction: ltr;
+    font-feature-settings: 'liga';
+    -webkit-font-smoothing: antialiased;
+}
+.basic {
+    color: hotpink;
+    background-color: yellow;
+    font-weight: bold;
+    font-size: 20px;
+    font-family: Arial;
+}
+.state:link {
+    color: red;
+}
+.state:visited {
+    color: green;
+}
+.state:hover {
+    color: hotpink;
+}
+.state:active {
+    color: blue;
+}
+.decoration:link {
+    text-decoration: none;
+}
+.decoration:visited {
+    text-decoration: none;
+}
+.decoration:hover {
+    text-decoration: underline;
+}
+.decoration:active {
+    text-decoration: underline;
+}
+.background:link {
+    background-color: yellow;
+}
+.background:visited {
+    background-color: cyan;
+}
+.background:hover {
+    background-color: lightgreen;
+}
+.background:active {
+    background-color: hotpink;
+}
+.auto {
+    cursor: auto;
+}
+.pointer {
+    cursor: pointer;
+}
+.crosshair {
+    cursor: crosshair;
+}
+.move {
+    cursor: move;
+}
+.text {
+    cursor: text;
+}
+.wait {
+    cursor: wait;
+}
+.help {
+    cursor: help;
+}
+.default{
+    cursor: default;
+}
+.e-resize{
+    cursor: e-resize;
+}
+.n-resize{
+    cursor: n-resize;
+}
+.ne-resize{
+    cursor: ne-resize;
+}
+.nw-resize{
+    cursor: nw-resize;
+}
+.s-resize{
+    cursor: s-resize;
+}
+.btn1:link, .btn1:visited {
+    background-color: #f44336;
+    color: white;
+    padding: 14px 25px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+}
+.btn1:hover, .btn1:active {
+    background-color: red;
+}
+.btn2:link, .btn2:visited {
+    background-color: white;
+    color: black;
+    border: 2px solid green;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+}
+.btn2:hover, .btn2:active {
+    background-color: green;
+    color: white;
+}
+.circle {
+    list-style-type: circle;
+}
+.disc {
+    list-style-type: disc;
+}
+.square {
+    list-style-type: square;
+}
+.upper {
+    list-style-type: upper-roman;
+}
+.lower {
+    list-style-type: lower-roman;
+}
+.alpha {
+    list-style-type: lower-alpha;
+}
+.decimal {
+    list-style-type: decimal;
+}
+.image-list {
+    list-style-image: url("star.png");
+    list-style-type: square;
+}
+.outside {
+    list-style-position: outside;
+}
+.inside {
+    list-style-position: inside;
+}
+.no-marker {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+.short-list {
+    list-style: square inside;
+}
+.colored-ol {
+    background-color: salmon;
+    padding: 20px 40px;
+}
+.colored-ol li {
+    background-color: mistyrose;
+    color: darkred;
+    padding: 10px;
+    margin-left: 20px;
+}
+.colored-ul {
+    background-color: powderblue;
+    padding: 20px 40px;
+}
+.colored-ul li {
+    background-color: mistyrose;
+    color: darkblue;
+    padding: 10px;
+    margin: 5px;
+}
+.border-list {
+    list-style-type: none;
+    padding: 0;
+}
+.border-list li {
+    background-color: white;
+    color: black;
+    border-left: 5px solid red;
+    margin: 10px 0;
+    padding: 10px;
+}
